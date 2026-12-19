@@ -4,3 +4,42 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+#Actix
+actix-cors = "0.7.4"
+actix-multipart = "0.8.11"
+actix-web = "4.24.2"
+actix-web-httpauth = "0.8.3"
+
+#Database
+mongodb = "3.11.0"
+
+#Json web Token
+jsonwebtoken = { version = "12.0.0", features = ["rust_crypto"] }
+
+#Client-&-Response
+reqwest = { version = "0.13.5", features = ["json", "multipart"] }
+
+#Json Value
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+#Solana
+solana-sdk = "3.0"
+solana-client = "3.0"
+anchor-client = { version = "1.2.0", features = ["async"] }
+
+#Encryptiong
+base64 = "0.23.1"
+bcrypt = "0.19.3"
+
+#Asynchronus-check
+future-utils = "0.12.1"
+
+#list of u8 to String
+bincode = "3.0.0"
+
+#convert u8 to struct
+borsh = "1.9.0"
+
+#Gen new ID
+uuid = { version = "1.29.3", features = ["v4", "serde", "fast-rng"] }
