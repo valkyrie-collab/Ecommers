@@ -1,0 +1,38 @@
+# Actix (Rust backend)
+ecommers_actix/target/
+ecommers_actix/**/*.rs.bk
+
+# Anchor (Solana program & local test artifacts)
+ecommers_anchor/target/
+ecommers_anchor/.anchor/
+ecommers_anchor/en-ledger/
+ecommers_anchor/test-ledger/
+ecommers_anchor/node_modules/
+ecommers_anchor/**/*.rs.bk
+
+# React (frontend)
+ecommers_react/node_modules/
+ecommers_react/dist/
+ecommers_react/build/
+ecommers_react/.vite/
+ecommers_react/*.tsbuildinfo
+
+# Shared logs & caches
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Environment files & secrets (keep examples)
+.env
+.env.*
+!.env.example
+**/!*.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*~
